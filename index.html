@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zain Bookworks</title>
+<link rel ="stylesheet" href ="style.css"/>
+  <nav class="navbar">
+    <div class="nav-container">
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Produk.html">Produk</a></li>
+        <li><a href="Bedah Buku Artikel.html">Bedah Buku Artikel</a></li>
+        <li><a href="Testimoni.html">Testimoni</a></li>
+        <li><a href="Tampil Testimoni.html">Tampil Testimoni</a></li>
+        <li><a href="Video Produk Event.html">Video Produk Event</a></li>
+        <li><a href="Kontak.html">Kontak</a></li>
+  </ul>
+    </div>
+  </nav>
+</head>
+<body>
+
+  <section class="daftar-produk">
+  <div class="produk">
+  <img src="images/Logo.png" alt="Logo" class="logo">
+  <div class="container">
+  <div class="stat-card">
+    <span class="counter" data-target="1000">0</span>
+    <span class="label">Pengunjung Puas</span>
+  </div>
+  <div class="stat-card">
+    <span class="counter" data-target="100">0</span>
+    <span class="label">Data Pengunjung</span>
+  </div>
+
+  <div class="stat-card">
+    <span class="counter" data-target="1200">0</span>
+    <span class="label">Buku Favorit</span>
+  </div>
+
+  <div class="stat-card">
+    <span class="counter" data-target="75">0</span>
+    <span class="label">Pengunjung Terbaik</span>
+  </div>
+
+  <div class="stat-card">
+    <span class="counter" data-target="99">0</span>
+    <span class="label">Rating Positif</span>
+  </div>
+</div>
+<script>
+  const counters = document.querySelectorAll('.counter');
+  
+  counters.forEach(counter => {
+    const updateCount = () => {
+      const target = +counter.getAttribute('data-target');
+      const count = +counter.innerText;
+      
+      // Mengatur durasi animasi agar halus
+      const speed = 150; 
+      const increment = target / speed;
+
+      if (count < target) {
+        counter.innerText = Math.ceil(count + increment);
+        setTimeout(updateCount, 15);
+      } else {
+        counter.innerText = target;
+      }
+    };
+
+    updateCount();
+  });
+</script>
+
+    <h1>Selamat Datang di Usaha Buku Zain</h1>
+    <h2>Anda bisa mencari aneka buku di toko kamu</h2>
+<p>Website ini berisi informasi tentang produk buku, bedah
+buku, dan testimoni pelanggan. Website buku sebaiknya memiliki desain yang bersih, rapi, dan menenangkan. Penggunaan tipografi yang mudah dibaca (serif atau sans-serif yang modern) sangat krusial karena audiens Anda adalah orang-orang yang gemar membaca.
+Warna: Gunakan palet warna yang hangat (seperti krem, kayu, atau biru tua) untuk memberikan kesan intelektual dan nyaman.
+Navigasi: Menu harus dikategorikan berdasarkan Genre, Penulis, Buku Terlaris (Bestseller), dan Rilisan Terbaru.</p>
+
+<h1>Mengenal Ukuran Buku by Zain</h1>
+ <h2>Sebelum cari buku harus tau ukurannya</h2>
+<p>Ukuran Buku adalah sebuah inisiatif yang berfokus pada kurasi literatur dan apresiasi terhadap objek buku. Di bawah arahan Zain, platform ini tumbuh menjadi wadah bagi para pecinta buku yang mencari judul-judul berkualitas, mulai dari sastra, filsafat, hingga buku-buku seni yang mungkin sulit ditemukan di toko buku arus utama (mainstream).
+Karakteristik Utama:
+Kurasi yang Personal: Zain seringkali mengkurasi koleksinya berdasarkan kualitas konten dan estetika buku itu sendiri. Setiap buku yang dipajang biasanya dipilih dengan pertimbangan mendalam.
+Estetika Visual: Akun atau platform Ukuran Buku dikenal dengan presentasi visualnya yang sangat rapi, minimalis, dan aesthetic. Foto-foto buku diambil dengan gaya yang menonjolkan tekstur kertas dan desain sampul.
+Pendekatan Komunitas: Lebih dari sekadar transaksi jual-beli, Ukuran Buku sering membagikan kutipan (quotes), ulasan singkat, dan rekomendasi yang memicu diskusi di antara pengikutnya (terutama di media sosial seperti Instagram).</p>
+<h1>Jenis Jenis Buku by Zain</h1>
+ <h2>Sejauh mana sih pengetahuanmu tentang buku?</h2>
+<p> Buku akademik dan ilmu pengetahuan merupakan sumber informasi yang ditulis berdasarkan penelitian,
+   data, dan kajian ilmiah objektif dengan tujuan utama untuk mendidik serta memberikan pemahaman mendalam tentang suatu bidang ilmu, 
+   seperti yang terlihat pada buku teks pelajaran untuk mata pelajaran seperti Matematika, Fisika, atau Kimia yang menyajikan teori dan soal latihan secara sistematis, hingga buku-buku yang membahas teori Ekonomi dan prinsip Bisnis. 
+   Jenis ini juga mencakup karya ilmiah seperti skripsi, tesis, atau disertasi yang merupakan hasil penelitian untuk gelar kesarjanaan, serta literatur Industri dan Teknik yang fokus pada penerapan ilmu pengetahuan dalam teknologi rekayasa dan manufaktur. Selain itu,
+    terdapat pula buku rujukan seperti Kamus Bahasa Indonesia atau Bahasa Inggris yang menjelaskan arti kata secara alfabetis, dan Ensiklopedia yang menyediakan informasi komprehensif dari berbagai cabang ilmu pengetahuan.
+
+</p>
+<h1>Tips Merawat Buku by Zain</h1>
+ <h2>Gimana sih cara kamu ngerawat buku?</h2>
+<p>Bersihkan Debu Secara Rutin: Gunakan kemoceng bulu ayam yang lembut atau kain mikrofiber kering untuk membersihkan bagian atas buku. Lakukan setidaknya seminggu sekali.
+Hapus Noda Pensil: Jika ada coretan pensil, gunakan penghapus yang sangat lembut secara perlahan agar kertas tidak robek.
+Buka Buku Secara Berkala: Jangan biarkan buku tertutup selama bertahun-tahun. Sesekali buka dan balik halamannya agar kertas tidak lengket dan mendapatkan udara</p>
+<h1>Informasi mencari buku terbaik </h1>
+ <h2>Dapet info buku biasanya dari mana ya?</h2>
+<p>Jika Anda menyukai satu buku, kemungkinan besar Anda akan menyukai karya lain dari penulis yang sama atau penerbit yang memiliki selera serupa.
+Penerbit Berkualitas: Di Indonesia, penerbit seperti Gramedia Pustaka Utama (GPU), Marjin Kiri, Mooi, atau Kepustakaan Populer Gramedia (KPG) sering kali memiliki standar kurasi yang tinggi.
+Lingkaran Penulis: Lihat siapa yang memberikan kutipan (blurb) di sampul belakang buku. Penulis hebat biasanya memberikan rekomendasi untuk buku-buku yang mereka anggap setara kualitasnya.</p>
+
+
+<div class="rating">
+        <span>★</span>
+        <span>★</span>
+        <span>★</span>
+        <span>★</span>
+        <span>★</span>
+</div>
+</section>
+
+  </section>
+  
+</body>
+  <footer>
+    <p>&copy; 2026 Toko Buku Zain</p>
+  </footer>
+</html>
